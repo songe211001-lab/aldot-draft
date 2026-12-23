@@ -161,7 +161,7 @@ textarea.input{height:110px;padding:14px;resize:none}
 .toast{position:fixed;left:50%;bottom:100px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:12px;padding:12px 18px;font-size:14px;display:none;z-index:60;white-space:nowrap}
 </style>
 </head>
-<body><div id="draftbar" style="display:flex;justify-content:space-between;gap:12px;align-items:center;padding:7px 16px;background:#222;color:#fff;font:600 13px/1.4 Pretendard,'Noto Sans KR',sans-serif;position:relative;z-index:9999"><span>A안 시안 · 실제로 접수되지 않습니다</span><a href="./" style="color:#fff;text-decoration:underline;white-space:nowrap">시안 목록</a></div><script>if(self!==top)document.getElementById('draftbar').remove()</script>
+<body><style>@media(max-width:480px){#draftbar .dn{display:none}}</style><div id="draftbar" style="display:flex;justify-content:space-between;gap:12px;align-items:center;padding:7px 16px;background:#222;color:#fff;font:600 13px/1.4 Pretendard,'Noto Sans KR',sans-serif;position:relative;z-index:9999"><span>A안 시안<span class="dn"> · 실제로 접수되지 않습니다</span></span><span style="display:flex;gap:6px;flex:none"><a href="./" style="padding:4px 10px;border:1px solid #777;border-radius:7px;color:#fff;text-decoration:none;white-space:nowrap">시안 목록</a><a href="../" style="padding:4px 10px;border:1px solid #777;border-radius:7px;color:#fff;text-decoration:none;white-space:nowrap">프로젝트 목록</a></span></div><script>if(self!==top)document.getElementById('draftbar').remove()</script>
 <div class="app">
 
 <!-- ================= MAIN ================= -->

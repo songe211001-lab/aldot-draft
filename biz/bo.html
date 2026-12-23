@@ -76,7 +76,7 @@ dialog h2{font-size:19px;margin-bottom:6px}dialog p{color:var(--sub);margin-bott
 @media(prefers-reduced-motion:reduce){.toast{transition:none}}
 </style>
 </head>
-<body><div id="draftbar" style="display:flex;justify-content:space-between;gap:12px;align-items:center;padding:7px 16px;background:#222;color:#fff;font:600 13px/1.4 Pretendard,'Noto Sans KR',sans-serif;position:relative;z-index:9999"><span>BO 시안 · 실제로 접수되지 않습니다</span><a href="./" style="color:#fff;text-decoration:underline;white-space:nowrap">시안 목록</a></div><script>if(self!==top)document.getElementById('draftbar').remove()</script>
+<body><style>@media(max-width:480px){#draftbar .dn{display:none}}</style><div id="draftbar" style="display:flex;justify-content:space-between;gap:12px;align-items:center;padding:7px 16px;background:#222;color:#fff;font:600 13px/1.4 Pretendard,'Noto Sans KR',sans-serif;position:relative;z-index:9999"><span>BO 시안<span class="dn"> · 실제로 접수되지 않습니다</span></span><span style="display:flex;gap:6px;flex:none"><a href="./" style="padding:4px 10px;border:1px solid #777;border-radius:7px;color:#fff;text-decoration:none;white-space:nowrap">시안 목록</a><a href="../" style="padding:4px 10px;border:1px solid #777;border-radius:7px;color:#fff;text-decoration:none;white-space:nowrap">프로젝트 목록</a></span></div><script>if(self!==top)document.getElementById('draftbar').remove()</script>
 <div class="demo"><b>시안 확인용</b>
   <label>권한 <select id="role"><option value="super">슈퍼 관리자 · 정OO</option><option value="agent">상담 담당자 · 홍OO</option><option value="view">조회 전용 · 김OO</option></select></label>
   <label>예외 상황 <select id="fault"><option value="">없음</option><option value="load">목록 조회 실패</option><option value="conflict">다른 관리자가 먼저 저장</option></select></label>
